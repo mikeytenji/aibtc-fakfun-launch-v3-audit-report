@@ -28,7 +28,8 @@ what was checked is listed at the end.
   1–3-sat-to-target buy stall.
 - `register-canonical-launch` not bound to dex wiring; duplicate-bonus
   overwrite; core `is-approved-caller` gate bypass (`my2i4e9i452329f2f465`,
-  `my2i60ff1e5161717834`).
+  `my2i60ff1e5161717834`, `my2iqixdb02b8eda25fb`,
+  `my2iqrmo6c44497527df`).
 - One-shot init auth is `tx-sender`-only / init hijack in the deploy
   window; fee-airdrop residual (`my2i7mjv4bba6a94b629`).
 - `fakfun-core-v3` admin auth is `tx-sender`-only (incl. `propose-admin`
@@ -227,7 +228,7 @@ absence.
   after our entry; credited there, not re-claimed.
 
 Coverage honesty: full static read of all in-scope contracts at `bc2ed4e`
-plus v2 reference diff, two sweeps; dedup against all 13 submissions on
+plus v2 reference diff, two sweeps; dedup against all 15 submissions on
 the board at deepening time (2026-12-25). F1–F3 reproduced by execution
 as described above (script + full output in `poc/`); the remaining
 contracts' F2/F3 instances are static-pattern claims, stated as such.
