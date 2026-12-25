@@ -1,0 +1,1 @@
+{"name":"fakfun-v3-poc","private":true,"type":"module","dependencies":{"@stacks/clarinet-sdk":"4.3.0","@stacks/transactions":"7.8.0"}}
