@@ -1,0 +1,7 @@
+[project]
+name = "fakfun-v3-poc"
+description = ""
+authors = []
+cache_dir = "./.cache"
+
+[contracts]
